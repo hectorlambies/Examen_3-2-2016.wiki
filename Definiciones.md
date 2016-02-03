@@ -30,3 +30,5 @@ Un formulario es un espacio donde el usuario puede introducir datos como un nomb
 Una plantilla es un ejemplo de web preconstruida la cual hay que modificar para adaptarlo al uso que le vamos a dar a nuestra web, nos sirve de guía muchas veces para componer una web y son de mucha utilidad dentro de este campo.
 #Framework#
 Es un software contruido por un conjunto de modulos o una estructura que nos ayuda a programar una web desde cero, por ejemplo uno muy conocido es Bootstrap que nos ayuda a componer el documento HTML mas fácil y rapido poniendo por ejemplo las etiquetas que necesitemos. Otros conocidos también son Blueprint, .NET o SemanticUI.
+#Bitnami#
+Bitnami es una libreria local que crea un servidor con un CMS para simular la publicacion de la web y permitiendo la modificación de la misma.
