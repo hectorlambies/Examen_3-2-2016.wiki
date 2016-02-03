@@ -25,3 +25,8 @@ Un terminal es un lugar donde se espera la entrada de datos por parte del usuari
 Es una plataforma online en la que todos los usuarios aportan cosas en beneficio general, tiene tambien un apartado privado aunque hay que pagar por el. 
 Algunas plataformas parecidas a Github son Bitbucket, SourceForge o Redmine, aunque Github es la mas conocida dentro del mundo de la programación.
 ![Github logo](https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png)
+#Formularios y plantillas#
+Un formulario es un espacio donde el usuario puede introducir datos como un nombre una dirección de correo o una contraseña de acceso para enviar los datos al servidor.
+Una plantilla es un ejemplo de web preconstruida la cual hay que modificar para adaptarlo al uso que le vamos a dar a nuestra web, nos sirve de guía muchas veces para componer una web y son de mucha utilidad dentro de este campo.
+#Framework#
+Es un software contruido por un conjunto de modulos o una estructura que nos ayuda a programar una web desde cero, por ejemplo uno muy conocido es Bootstrap que nos ayuda a componer el documento HTML mas fácil y rapido poniendo por ejemplo las etiquetas que necesitemos. Otros conocidos también son Blueprint, .NET o SemanticUI.
