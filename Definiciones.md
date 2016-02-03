@@ -15,4 +15,4 @@
 <h2>Cliente</h2>
 Un cliente es un software o una maquina fisica que demanda datos a otro dispositivo (servidor), existen varios tipos de clientes, por ejemplo un ordenador de sobremesa o _desktop_.
 # CMS #
-CMS es un sistema de gestión de contenidos o en inglés _content management system_.
+CMS es un sistema de gestión de contenidos o en inglés _content management system_. Es un programa que permite crear páginas web con la ayuda de plantillas más facilmente y mejor visualmente que programando a nivel básico. Existen muchas CMS, pero las mas conocidas son [Wordpress](https://es.wordpress.org/), [Joomla](https://www.joomla.org/), [Moodle](https://moodle.org/?lang=es)o [Processwire](https://processwire.com/).
