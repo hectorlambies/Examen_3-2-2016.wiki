@@ -21,3 +21,6 @@ Es un editor de texto y de codigo fuente, es gratuito en su web oficial pero tie
 #Terminal#
 Un terminal es un lugar donde se espera la entrada de datos por parte del usuario para comunicarse con la maquina, ya que esta esta esperando recibir ordenes. Principalmente existen dos tipos de terminales, el terminal e texto que es esa conocida pantalla negra con una barra parpadeando la cual nos indica que espera ordenes para ejecutar, y el teminal gráfico, que es el mas conocido y utilizado actualmente que consiste en un cursor con unos iconos muy gtráficos pero que realmente  se ejecuta en texto dentro de la maquina.
 ![Terminal free dos](http://www.chtaube.eu/computers/freedos/bootable-usb/prompt.jpg)
+#Github#
+Es una plataforma online en la que todos los usuarios aportan cosas en beneficio general, tiene tambien un apartado privado aunque hay que pagar por el. 
+Algunas plataformas parecidas a Github son Bitbucket, SourceForge o Redmine, aunque Github es la mas conocida dentro del mundo de la programación.
