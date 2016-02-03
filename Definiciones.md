@@ -24,3 +24,4 @@ Un terminal es un lugar donde se espera la entrada de datos por parte del usuari
 #Github#
 Es una plataforma online en la que todos los usuarios aportan cosas en beneficio general, tiene tambien un apartado privado aunque hay que pagar por el. 
 Algunas plataformas parecidas a Github son Bitbucket, SourceForge o Redmine, aunque Github es la mas conocida dentro del mundo de la programación.
+![Github logo](https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png)
