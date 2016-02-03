@@ -9,3 +9,8 @@
 <h2><b>Javascript</b></h2>
 <p>Es un lenguaje de programación interpretado, se usa en el lado del cliente y es principal en las paginas web dinámicas, es muy parecido al lenguaje C aunque con una orientación distinta a este, al igual que CSS, Javascript tambien puede ejecutarse en un documento ajeno al HTML o en la cabecera del documento HTML, de nuevo la manera correcta es llamar a un documento JS externo.</p>
 ![Javascript logo](http://www.brandsoftheworld.com/sites/default/files/styles/logo-thumbnail/public/082014/js1_0.png?itok=BqOjTfHU)
+<h1>Servidor y cliente</h1>
+<h2>Servidor</h2>
+<p>Básicamente el servidor es el que otorga la información que el cliente requiere, quien da la respuesta a las peticiones del cliente, un servidor puede ser cualquier ordenador cuando envia datos a otro lugar, en ese caso esta actuando de servidor </p>
+<h2>Cliente</h2>
+<p>Un cliente es un software o una maquina fisica que demanda datos a otro dispositivo (servidor), existen varios tipos de clientes, por ejemplo un ordenador de sobremesa o ***desktop***.</p>
