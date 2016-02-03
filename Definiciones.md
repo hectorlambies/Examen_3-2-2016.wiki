@@ -13,4 +13,4 @@
 <h2>Servidor</h2>
 <p>Básicamente el servidor es el que otorga la información que el cliente requiere, quien da la respuesta a las peticiones del cliente, un servidor puede ser cualquier ordenador cuando envia datos a otro lugar, en ese caso esta actuando de servidor </p>
 <h2>Cliente</h2>
-<p>Un cliente es un software o una maquina fisica que demanda datos a otro dispositivo (servidor), existen varios tipos de clientes, por ejemplo un ordenador de sobremesa o _desktop_.</p>
+<p>Un cliente es un software o una maquina fisica que demanda datos a otro dispositivo (servidor), existen varios tipos de clientes, por ejemplo un ordenador de sobremesa o </p>_desktop_ .
